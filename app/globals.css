@@ -208,3 +208,25 @@ h1 em,h2 em{font:italic 400 .98em/.99 var(--display);letter-spacing:-.075em}
 .studio-nav details{position:relative}.studio-nav summary{cursor:pointer;font-weight:700;list-style:none;padding:.65rem 0}.studio-nav summary::-webkit-details-marker{display:none}.studio-nav summary:after{content:" ▾";font-size:.75em}.studio-nav summary:focus-visible{outline:3px solid #477c2f;outline-offset:4px}.studio-dropdown{position:absolute;top:100%;left:0;min-width:15rem;padding:1rem;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 35px #171b181c;z-index:20;display:grid;gap:.5rem;border-radius:.5rem}.studio-dropdown a{white-space:normal}.studio-hero{background:#171b18;color:#fff;border-radius:1rem;padding:clamp(2rem,6vw,6rem);margin-block:2rem 4rem;position:relative;overflow:hidden}.studio-hero .kicker,.studio-hero .intro{color:#dbe4d7}.studio-hero h1 em{color:var(--accent)}.studio-hero .button{background:var(--accent);color:var(--ink)}.studio-hero .text-link{color:white}.archive-visual{aspect-ratio:16/10;background:linear-gradient(135deg,#20382e,#394b40);color:white;display:grid;place-content:center;text-align:center;padding:1.5rem;border-radius:.5rem}.archive-visual strong{font-size:clamp(1.4rem,3vw,2.6rem);line-height:1.1}.archive-visual small{color:#d0fa68;margin-top:.75rem}.studio-process{padding-block:4rem}.studio-process .directory-pair article{padding:1.5rem;border:1px solid var(--line);border-radius:.5rem}.studio-nav{flex-wrap:wrap}
 @media(max-width:760px){.studio-nav{display:flex!important;justify-content:center;gap:1rem;grid-column:1/-1;grid-row:2;padding-bottom:.75rem}.studio-dropdown{min-width:12rem;left:50%;transform:translateX(-50%)}.studio-hero{margin-block:1rem 2rem}.head-inner{gap:.5rem}.studio-hero h1{overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Desktop mega navigation: hover, keyboard and native click support */
+@media(min-width:761px) and (hover:hover) and (pointer:fine){
+.masthead{position:relative;z-index:50;background:var(--paper)}
+.head-inner{position:relative;min-height:6rem}
+.studio-nav{gap:2.5rem;align-self:stretch}
+.studio-nav details{position:static;display:flex;align-items:center;height:100%}
+.studio-nav summary{display:flex;align-items:center;gap:.4rem;height:100%;padding:0 .3rem;position:relative}
+.studio-nav summary:after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.studio-nav details:hover summary:after,.studio-nav details[open] summary:after{transform:rotate(225deg)}
+.studio-nav details:not([open])>.studio-dropdown{content-visibility:visible;display:grid}
+.studio-nav details>.studio-dropdown{position:absolute;top:100%;left:0;right:0;min-width:0;transform:translateY(8px);visibility:hidden;opacity:0;pointer-events:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:2rem;background:#171b18;color:#fff;border:1px solid #343d35;border-radius:0 0 18px 18px;box-shadow:0 24px 60px #0003;transition:opacity .18s,transform .18s,visibility .18s}
+.studio-nav details:hover>.studio-dropdown,.studio-nav details:focus-within>.studio-dropdown,.studio-nav details[open]>.studio-dropdown{visibility:visible;opacity:1;pointer-events:auto;transform:translateY(0)}
+.studio-nav details:hover{z-index:2}
+.studio-dropdown a{display:flex;align-items:center;justify-content:space-between;min-height:76px;padding:1.2rem 1.4rem;background:#252d27;border:1px solid #39443a;border-radius:10px;font-size:1.12rem;transition:background .2s,color .2s}
+.studio-dropdown a:after{content:"↗";position:static;transform:none;background:none;height:auto;color:#d0fa68;font-size:1.25rem}
+.studio-dropdown a:hover,.studio-dropdown a:focus-visible{background:#d0fa68;color:#171b18}
+.studio-dropdown a:hover:after{color:#171b18}
+.head-contact{background:#171b18;color:white;border-radius:999px;padding:.75rem 1.4rem}
+.head-contact:hover{background:#d0fa68;color:#171b18}
+}
+@media(max-width:760px),(hover:none){.studio-nav details[open]>.studio-dropdown{display:grid;z-index:60}.studio-nav summary{min-height:44px}.studio-dropdown a{padding:.7rem .4rem}}
