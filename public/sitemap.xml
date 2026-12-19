@@ -1,27 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://kamaal.com.au/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/work/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/ventures/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/media/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/about/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/work/sydney-security-data/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/work/equinox-projects/</loc>
-</url>
-<url>
-<loc>https://kamaal.com.au/work/jonos-party-bus/</loc>
-</url>
+  <url><loc>https://kamaal.com.au/</loc></url>
+  <url><loc>https://kamaal.com.au/work/</loc></url>
+  <url><loc>https://kamaal.com.au/contact/</loc></url>
+  <url><loc>https://kamaal.com.au/blog/</loc></url>
+  <url><loc>https://kamaal.com.au/work/equinox-projects/</loc></url>
+  <url><loc>https://kamaal.com.au/work/sydney-security-data/</loc></url>
+  <url><loc>https://kamaal.com.au/work/jonos-party-bus/</loc></url>
+  <url><loc>https://kamaal.com.au/work/design-development/</loc></url>
+  <url><loc>https://kamaal.com.au/work/ecommerce/</loc></url>
+  <url><loc>https://kamaal.com.au/work/seo-case-studies/</loc></url>
+  <url><loc>https://kamaal.com.au/services/websites/</loc></url>
+  <url><loc>https://kamaal.com.au/services/ecommerce/</loc></url>
+  <url><loc>https://kamaal.com.au/services/marketing/</loc></url>
+  <url><loc>https://kamaal.com.au/services/ai/</loc></url>
+  <url><loc>https://kamaal.com.au/services/web-design/</loc></url>
+  <url><loc>https://kamaal.com.au/services/website-redesign/</loc></url>
+  <url><loc>https://kamaal.com.au/services/responsive-design/</loc></url>
+  <url><loc>https://kamaal.com.au/services/ui-ux-design/</loc></url>
+  <url><loc>https://kamaal.com.au/services/wordpress-development/</loc></url>
+  <url><loc>https://kamaal.com.au/services/nextjs-react/</loc></url>
+  <url><loc>https://kamaal.com.au/services/custom-web-development/</loc></url>
+  <url><loc>https://kamaal.com.au/services/headless-cms/</loc></url>
+  <url><loc>https://kamaal.com.au/services/hosting-domains/</loc></url>
+  <url><loc>https://kamaal.com.au/services/website-maintenance/</loc></url>
+  <url><loc>https://kamaal.com.au/services/performance-optimisation/</loc></url>
+  <url><loc>https://kamaal.com.au/services/shopify-development/</loc></url>
+  <url><loc>https://kamaal.com.au/services/woocommerce-development/</loc></url>
+  <url><loc>https://kamaal.com.au/services/wholesale-b2b/</loc></url>
+  <url><loc>https://kamaal.com.au/services/product-catalogues/</loc></url>
+  <url><loc>https://kamaal.com.au/services/store-migrations/</loc></url>
+  <url><loc>https://kamaal.com.au/services/payment-integrations/</loc></url>
+  <url><loc>https://kamaal.com.au/services/seo-strategy/</loc></url>
+  <url><loc>https://kamaal.com.au/services/technical-seo-audits/</loc></url>
+  <url><loc>https://kamaal.com.au/services/local-seo/</loc></url>
+  <url><loc>https://kamaal.com.au/services/keyword-research/</loc></url>
+  <url><loc>https://kamaal.com.au/services/content-strategy/</loc></url>
+  <url><loc>https://kamaal.com.au/services/analytics-reporting/</loc></url>
+  <url><loc>https://kamaal.com.au/services/conversion-optimisation/</loc></url>
+  <url><loc>https://kamaal.com.au/services/web-applications/</loc></url>
+  <url><loc>https://kamaal.com.au/services/api-integrations/</loc></url>
+  <url><loc>https://kamaal.com.au/services/business-automation/</loc></url>
+  <url><loc>https://kamaal.com.au/services/ai-powered-solutions/</loc></url>
+  <url><loc>https://kamaal.com.au/services/digital-consultancy/</loc></url>
 </urlset>

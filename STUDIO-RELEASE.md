@@ -18,3 +18,10 @@
 - [ ] Add accessible enquiry form after mailbox works; spam protection and privacy notice.
 - [ ] Benchmark performance and accessibility on real devices.
 - [ ] Consider labs, client portal, billing and domain integrations only after core launch.
+
+## Service page release — 20 December 2026
+- 29 distinct service landing pages and four service hubs, plus three curated portfolio categories. Shared menu and footer, related services, relevant documented case studies, FAQs, reference links, per-page metadata, canonical URLs and sitemap.
+- Four original AI-generated category illustrations, labelled as illustrations; real existing portfolio imagery remains separate. Bespoke service imagery and verified screenshots still needed for more projects.
+- 50 existing short blog guides remain readable and interlinked, but are intentionally noindex until substantially expanded; excluded from sitemap.
+- No guaranteed rankings or invented search volumes. Check Google Search Console and actual enquiries after publishing; expand pages based on real query data.
+- Contact email and backend form still pending. LinkedIn is available as a direct alternative.
