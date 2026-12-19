@@ -255,3 +255,21 @@ h1 em,h2 em{font:italic 400 .98em/.99 var(--display);letter-spacing:-.075em}
 @media(max-width:999px),(hover:none){.mega-nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:.3rem 1rem;width:100%}.head-inner{flex-wrap:wrap}.mega-trigger{padding:.6rem 0}.mega-trigger span{display:none}.mega-panel{display:none}.mega-item:focus-within>.mega-panel{display:grid;position:absolute;top:100%;left:0;right:0;background:white;color:#171b18;padding:1rem;gap:1rem;max-height:60vh;overflow:auto;box-shadow:0 12px 30px #0003}.mega-column a{display:block;padding:.5rem}.mega-column strong{display:block;padding:.5rem}}
 
 .footer-directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;margin:3rem 0}.footer-directory a{display:block;margin:.6rem 0}.footer-directory h3{font-size:1rem}.mega-nav{gap:clamp(.4rem,1vw,1rem);font-size:.85rem}
+
+/* Mega menu interaction: continuous pointer path and consistent chevrons. */
+.mega-nav .mega-trigger{display:flex;align-items:center;gap:.45rem}
+.mega-nav .mega-trigger::after{content:none}
+.mega-nav .mega-trigger>span{display:inline-block;flex:0 0 7px;width:7px;height:7px;overflow:hidden;font-size:0;line-height:0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s ease}
+.mega-nav .mega-item:hover>.mega-trigger>span,.mega-nav .mega-item:focus-within>.mega-trigger>span{transform:translateY(2px) rotate(225deg)}
+@media(min-width:1000px) and (hover:hover) and (pointer:fine){
+  .mega-nav{align-self:stretch;align-items:stretch}
+  .mega-nav>.mega-item{align-self:stretch;display:flex;align-items:stretch}
+  .mega-nav>.mega-item>.mega-trigger{height:100%;padding:0;align-items:center}
+  .mega-nav>a{align-self:center}
+  .mega-nav .mega-panel{top:calc(100% - 1px);z-index:1;transition:opacity .15s ease;max-height:calc(100vh - 88px);overflow:auto}
+  .mega-nav .mega-item:hover>.mega-panel{z-index:3}
+  .mega-nav .mega-item:focus-within>.mega-panel{z-index:2}
+  .mega-nav .mega-item:hover:focus-within>.mega-panel{z-index:4}
+  .mega-nav .mega-panel a:after{position:static;content:none}
+  .mega-nav .mega-panel a>span{flex-shrink:0;margin-left:.5rem}
+}
