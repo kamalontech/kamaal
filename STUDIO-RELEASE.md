@@ -9,7 +9,8 @@
 - [ ] Run npm ci and npm run build; test all routes, mobile menu, keyboard and screen reader behavior.
 - [ ] Review page metadata, sitemap, canonical URLs and old venture/media redirects.
 ## Next iterations
-- [ ] Replace temporary wordmark with original signature SVG; test small-size readability.
+- [x] Replace temporary script font with an original handwritten signature wordmark in transparent WebP.
+- [ ] Finalise print-ready SVG master, favicon and brand identity guidelines; test more mobile devices.
 - [ ] Recover historical client screenshots and confirm role and permission; current versions may differ.
 - [ ] Recover 50+ original templates from source; label demos separately from commissioned projects.
 - [ ] Add responsive screenshot galleries, filters and individual case studies.

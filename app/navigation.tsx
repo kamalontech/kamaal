@@ -247,7 +247,7 @@ export default function Navigation(){
   },[]);
   return <><a className="skip-link" href="#main">Skip to content</a><header className="masthead agency-header" ref={headerRef}>
     <div className="shell head-inner">
-      <a className="wordmark" href="/" aria-label="kamaal, home">kamaal<span aria-hidden="true">.</span></a>
+      <a className="wordmark signature-wordmark" href="/" aria-label="kamaal, home"><img src="/images/kamaal-signature.webp" alt="kamaal" width={960} height={280} fetchPriority="high"/></a>
       <button className="mobile-toggle" type="button" aria-controls="agency-navigation" aria-expanded={mobileOpen} onClick={()=>{setMobileOpen(!mobileOpen);setOpenGroup(null)}}>{mobileOpen?"Close":"Menu"} <span aria-hidden="true">{mobileOpen?"×":"☰"}</span></button>
       <nav id="agency-navigation" aria-label="Main navigation" className={"nav-links mega-nav"+(mobileOpen?" mobile-open":"")}>
       {items.map((item,i)=>item.groups.length?<div className={"mega-item"+(openGroup===item.name?" is-open":"")} key={item.name}>

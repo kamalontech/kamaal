@@ -367,3 +367,9 @@ h1 em,h2 em{font:italic 400 .98em/.99 var(--display);letter-spacing:-.075em}
 }
 @media(max-width:760px){.service-hero,.service-body-grid{grid-template-columns:1fr}.service-hero{padding:1.2rem;gap:1.5rem}.service-hero h1{font-size:clamp(2.25rem,8vw,3.65rem)}.service-cta{align-items:flex-start;flex-direction:column}.service-page .page-intro h1{font-size:clamp(2.5rem,9vw,4.5rem)}.agency-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}.service-hero-image img{aspect-ratio:16/9}}
 @media(max-width:360px){.agency-header .wordmark{font-size:1.8rem}.agency-header .head-inner{gap:.35rem}.mobile-toggle{padding:.4rem}.agency-header .head-contact{padding:.45rem .55rem}}
+
+/* Original handwritten kamaal identity. */
+.agency-header .signature-wordmark{display:inline-flex;align-items:center;justify-self:start;width:clamp(152px,13.6vw,190px);padding:0;line-height:1;font-size:0}
+.signature-wordmark img{width:100%;height:auto;display:block;object-fit:contain}
+@media(max-width:999px),(hover:none){.agency-header .signature-wordmark{width:clamp(112px,23vw,160px)}}
+@media(max-width:360px){.agency-header .signature-wordmark{width:108px}}
