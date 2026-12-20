@@ -1,4 +1,2 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-export const metadata = {"title": "Media & presenting — Kamal Khanal | kamaal", "description": "TechNepali, SiteBaba, Kamal On Tech, Australian Dai and the James Kamal Show in development.", "alternates": {"canonical": "https://kamaal.com.au/media/"}};
-export default function Page() { const html = readFileSync(join(process.cwd(), "content", "media.html"), "utf8"); return <div dangerouslySetInnerHTML={{ __html: html }} />; }
+export const metadata={title:"Kamal Khanal | Professional portfolio",robots:{index:false,follow:true}};
+export default function Page(){return <main className="shell inside" id="main"><header className="page-intro"><h1>My professional portfolio.</h1><p className="lead">My focus is web development, eCommerce and SEO. Explore my career, client projects and availability.</p><div className="actions"><a className="button" href="/work/">My work</a><a className="text-link" href="/about/">About me</a></div></header></main>}

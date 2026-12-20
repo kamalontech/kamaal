@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kamaal.com.au/</loc></url>
   <url><loc>https://kamaal.com.au/work/</loc></url>
+  <url><loc>https://kamaal.com.au/about/</loc></url>
   <url><loc>https://kamaal.com.au/contact/</loc></url>
   <url><loc>https://kamaal.com.au/blog/</loc></url>
   <url><loc>https://kamaal.com.au/work/equinox-projects/</loc></url>
@@ -44,3 +45,4 @@
   <url><loc>https://kamaal.com.au/services/ai-powered-solutions/</loc></url>
   <url><loc>https://kamaal.com.au/services/digital-consultancy/</loc></url>
 </urlset>
+
