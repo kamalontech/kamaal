@@ -1,0 +1,10 @@
+{
+  "title": "Online store accessibility: make buying possible for more customers",
+  "description": "An accessible store lets customers browse, understand products and complete purchase using different inputs and assistive technologies.",
+  "category": "eCommerce",
+  "date": "2026-12-20",
+  "featuredImage": "/images/services/ecommerce-development.webp",
+  "relatedService": "ui-ux-design",
+  "draft": false,
+  "body": "An accessible store lets customers browse, understand products and complete purchase using different inputs and assistive technologies.\n\n## How I approach it\n\nCheck keyboard navigation, filter state, variant controls, price announcements, image descriptions and checkout errors. Prefer native semantics and readable labels.\n\n## A practical example\n\nA colour swatch should include the actual colour name and selected state rather than relying on visual colour alone.\n\n## What to check before you call it finished\n\nManually complete a shopping journey with keyboard and screen reader. Check zoom, contrast and validation; automated scans are a useful starting point only.\n\n## Related implementation checklist\n\n- User journeys and page architecture\n- Wireframes and interaction states\n- Responsive visual designs\n- Accessible components and form patterns\n- Usability checks and iteration\n\n## Test the whole shopping path\n\nUse keyboard navigation to open a category, narrow the selection with filters, choose a variation, add it to cart and proceed toward checkout. Confirm that price and stock changes can be understood, including by assistive technology where practical. Provide accessible labels for swatches and quantity controls. Avoid presenting images of text as the only source of product dimensions or instructions. When a form shows an error, make it clear which field needs attention and preserve information already entered where appropriate. Record issues by template and fix shared components first, because checkout accessibility cannot be solved by auditing just the homepage.\n\n## Further reading\n\n[Google’s SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)"
+}

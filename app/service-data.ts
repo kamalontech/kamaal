@@ -1334,6 +1334,252 @@ export const services = [
       "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products"
     ],
     "description": "If you are unsure which technology to choose, a short discovery and advisory engagement may save you from an unnecessary rebuild or subscription. I help you"
+  },
+  {
+    "slug": "landing-page-design",
+    "name": "Landing page design",
+    "category": "websites",
+    "title": "Landing page design for Sydney businesses",
+    "headline": "Turn focused traffic into useful enquiries.",
+    "intro": "A campaign landing page should continue the promise made in your advertisement. I design a page around the audience, offer and next step rather than sending every click to a generic homepage.",
+    "section": "My approach",
+    "body": "Map the traffic source, visitor question and qualifying details before designing. Write a clear headline, explain the offer, show genuine evidence and make contact accessible. Keep forms simple and optimise mobile performance.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Page brief and intent mapping",
+      "Responsive layout and focused copy",
+      "Accessible enquiry flow",
+      "Analytics event plan",
+      "Launch and QA"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "For a trades campaign, the page can explain the service, realistic coverage area and what happens after an enquiry. Include evidence from actual work, not generic claims.",
+    "faqs": [
+      {
+        "q": "Can you guarantee leads?",
+        "a": "No. Conversion depends on targeting, price, competition and the offer. I improve the journey and measure actual outcomes."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "web-design",
+      "conversion-optimisation"
+    ],
+    "guide": "landing-page-design",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://web.dev/learn/design/"
+    ],
+    "description": "A campaign landing page should continue the promise made in your advertisement. I design a page around the audience, offer and next step rather than sending every click to a generic homepage."
+  },
+  {
+    "slug": "website-audit",
+    "name": "Website audits",
+    "category": "websites",
+    "title": "Website audits and technical reviews in Sydney",
+    "headline": "Find the issues that matter before rebuilding.",
+    "intro": "A website audit helps identify problems with usability, performance, technical setup and enquiry journeys before deciding what to change.",
+    "section": "My approach",
+    "body": "Review important pages in their real context: mobile navigation, content accuracy, accessibility, forms, hosting, response codes, tracking and search signals. Prioritise issues by the effect on users and the business.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Technical issue register",
+      "Mobile and accessibility checks",
+      "Content and navigation review",
+      "Performance observations",
+      "Prioritised recommendations"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "If enquiries are missing, a website audit can uncover a broken form, confusing service details or slow mobile pages. An audit should distinguish observed faults from hypotheses that need testing.",
+    "faqs": [
+      {
+        "q": "Do I need to rebuild my entire website?",
+        "a": "Not necessarily. A targeted improvement may be enough, depending on the existing platform and maintainability."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "technical-seo-audits",
+      "performance-optimisation"
+    ],
+    "guide": "website-launch-checklist",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://web.dev/learn/performance/"
+    ],
+    "description": "A website audit helps identify problems with usability, performance, technical setup and enquiry journeys before deciding what to change."
+  },
+  {
+    "slug": "seo-copywriting",
+    "name": "SEO copywriting",
+    "category": "marketing",
+    "title": "SEO copywriting and website content in Sydney",
+    "headline": "Write content customers actually want to read.",
+    "intro": "Useful website copy combines service expertise, clear language and search intent. I develop content around genuine offerings and customer questions, not keyword repetition.",
+    "section": "My approach",
+    "body": "Identify what customers need to understand, group related queries and plan a page with useful answers, accurate facts and a clear next action. Verify names, claims and technical details before publication.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Search intent and content brief",
+      "Page hierarchy and headings",
+      "Useful service copy",
+      "Internal links and metadata",
+      "Editorial review"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "A business offering a specific construction service needs a page that explains the work, service area and process—not a dozen near-duplicate location pages with swapped place names.",
+    "faqs": [
+      {
+        "q": "Can you guarantee a top Google result?",
+        "a": "No. Relevant, accurate content can improve search foundations, but rankings also depend on competition and many other factors."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "keyword-research",
+      "local-seo"
+    ],
+    "guide": "content-strategy",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    ],
+    "description": "Useful website copy combines service expertise, clear language and search intent. I develop content around genuine offerings and customer questions, not keyword repetition."
+  },
+  {
+    "slug": "ai-chatbot-integration",
+    "name": "AI chatbot integration",
+    "category": "ai",
+    "title": "AI chatbot integration for Australian businesses",
+    "headline": "Help visitors find answers without inventing them.",
+    "intro": "A useful AI assistant can help people find approved business information, answer common questions and reach a person when needed. I scope a bounded integration around specific tasks.",
+    "section": "My approach",
+    "body": "Define permitted topics, knowledge sources, handoff paths and data handling. Validate model output, test adversarial and ambiguous inputs, and prevent the assistant making unsupported commitments.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Use-case definition",
+      "Knowledge-source preparation",
+      "Interface and integration",
+      "Evaluation and fallback",
+      "Handover and monitoring"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "A service business could use a chatbot to explain its published offerings and direct complex enquiries to the owner. It should not fabricate prices or claim appointment availability unless confirmed by a real system.",
+    "faqs": [
+      {
+        "q": "Does it replace customer support?",
+        "a": "Not by default. An assistant should support clearly defined tasks and escalate uncertainty to people."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "ai-powered-solutions",
+      "api-integrations"
+    ],
+    "guide": "ai-chatbots",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://platform.openai.com/docs/guides/safety-best-practices"
+    ],
+    "description": "A useful AI assistant can help people find approved business information, answer common questions and reach a person when needed. I scope a bounded integration around specific tasks."
+  },
+  {
+    "slug": "crm-integrations",
+    "name": "CRM integrations",
+    "category": "ai",
+    "title": "CRM and website integrations in Australia",
+    "headline": "Connect enquiries to the systems your team uses.",
+    "intro": "A CRM integration can reduce repetitive work between a website, sales pipeline and follow-up process. The right approach depends on supported APIs, permissions and actual workflow.",
+    "section": "My approach",
+    "body": "Define data fields, source of truth, consent requirements, duplicate handling and retry behaviour. Test successful and unsuccessful submissions, validate responses and keep credentials private.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Workflow mapping",
+      "API and connector assessment",
+      "Field mapping and validation",
+      "Failure and duplicate handling",
+      "Testing and documentation"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "A quote form can create an enquiry in a CRM, notify the owner and queue follow-up. If the CRM is unavailable, a defined failure route should help staff recover the enquiry.",
+    "faqs": [
+      {
+        "q": "Can every CRM be integrated?",
+        "a": "Only when the platform supports suitable interfaces or connectors and the necessary account permissions are available."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "business-automation",
+      "web-applications"
+    ],
+    "guide": "api-integrations",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+    ],
+    "description": "A CRM integration can reduce repetitive work between a website, sales pipeline and follow-up process. The right approach depends on supported APIs, permissions and actual workflow."
+  },
+  {
+    "slug": "ai-search-optimisation",
+    "name": "AI search visibility",
+    "category": "marketing",
+    "title": "AI search visibility and SEO foundations",
+    "headline": "Make your expertise useful and discoverable.",
+    "intro": "Search experiences increasingly include AI-generated answers. The foundations are accurate information, useful original content, crawlability and clear evidence—not a guaranteed placement technique.",
+    "section": "My approach",
+    "body": "Review service coverage, authoritative context, entity consistency, page structure and internal links. Make the website useful for people first and ensure intended pages are discoverable and accessible.",
+    "deliverableTitle": "What I can deliver",
+    "deliverables": [
+      "Search visibility review",
+      "Content and entity audit",
+      "Internal linking",
+      "Structured data review",
+      "Measurement plan"
+    ],
+    "exampleTitle": "A practical example",
+    "example": "A business can publish a detailed service explanation with verified case studies and contextual links, making it easier to understand what the company does without manufacturing claims.",
+    "faqs": [
+      {
+        "q": "Can you guarantee AI citations?",
+        "a": "No. Generated answers and search results change, and no consultant can promise inclusion."
+      },
+      {
+        "q": "How does the project start?",
+        "a": "Share your current website, target outcome and technical constraints. I can scope a practical next step before recommending implementation."
+      }
+    ],
+    "related": [
+      "seo-strategy",
+      "content-strategy"
+    ],
+    "guide": "ai-search-visibility",
+    "caseStudy": null,
+    "source": [
+      "Further reading",
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    ],
+    "description": "Search experiences increasingly include AI-generated answers. The foundations are accurate information, useful original content, crawlability and clear evidence—not a guaranteed placement technique."
   }
 ];
 export const hubs = [

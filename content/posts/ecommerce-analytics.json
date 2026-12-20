@@ -1,0 +1,10 @@
+{
+  "title": "eCommerce analytics: measure useful decisions, not just visits",
+  "description": "Analytics should help a merchant understand where customers find products, where purchase journeys fail and which activity produces real orders.",
+  "category": "eCommerce",
+  "date": "2026-12-20",
+  "featuredImage": "/images/services/ecommerce-development.webp",
+  "relatedService": "analytics-reporting",
+  "draft": false,
+  "body": "Analytics should help a merchant understand where customers find products, where purchase journeys fail and which activity produces real orders.\n\n## How I approach it\n\nConfigure meaningful product, cart, checkout and purchase events with consistent identifiers and currency. Compare platform order records with analytics and avoid double counting.\n\n## A practical example\n\nA campaign that generates many product clicks but few orders may need better intent targeting, product information or shipping clarity. Inspect the steps rather than guessing.\n\n## What to check before you call it finished\n\nValidate events in a test environment, reconcile revenue where practical and consider consent limitations. Report trends with context.\n\n## Related implementation checklist\n\n- GA4 and Search Console review\n- Key event and enquiry tracking plan\n- Tag and event validation\n- Traffic and landing page reporting\n- Practical improvement recommendations\n\n## Reconcile analytics with commerce data\n\nIdentify the actual source of truth for sales, normally the commerce system or order records. An analytics implementation may miss users due to consent, blockers or connection problems, and events may also be duplicated by competing scripts. Validate purchase IDs, currency and amounts in a controlled test order. Separate product interactions from completed purchases. Review how traffic channels are classified, and check whether your attribution assumptions are helping or misleading decisions. An improvement plan should identify the journey step and the expected business action, not promise revenue based solely on session counts.\n\n## Further reading\n\n[Google Analytics help](https://support.google.com/analytics/)"
+}
