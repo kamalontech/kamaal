@@ -455,3 +455,25 @@ h1 em,h2 em{font:italic 400 .98em/.99 var(--display);letter-spacing:-.075em}
 .project-brief form{display:grid;gap:1rem;margin-top:1.5rem}.project-brief label{display:grid;gap:.4rem;font-weight:650;font-size:.94rem}.project-brief input,.project-brief select,.project-brief textarea{width:100%;border:1px solid var(--line);padding:.7rem .8rem;font:inherit;background:white;color:var(--ink);border-radius:.35rem}.project-brief .actions{margin-top:.3rem}.project-brief button{cursor:pointer}
 .blog-filters{display:flex;flex-wrap:wrap;gap:.65rem;margin-block:1.5rem 2rem}.blog-filters a{padding:.55rem .85rem;border:1px solid var(--line);text-decoration:none;border-radius:99px;font-weight:650;font-size:.9rem}.blog-filters a:hover{background:var(--accent)}.blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin-top:1.4rem}.blog-card{border:1px solid var(--line);border-radius:.6rem;background:white;overflow:hidden;display:flex}.blog-card>a{display:flex;flex-direction:column;text-decoration:none;width:100%}.blog-card img{width:100%;aspect-ratio:16/9;object-fit:cover}.blog-card>a>div{padding:1.15rem;display:flex;flex-direction:column;gap:.7rem;flex:1}.blog-card h3{font-size:1.25rem;letter-spacing:-.025em;line-height:1.18}.blog-card p:not(.kicker){font-size:.9rem;color:var(--subtle)}.blog-card .text-link{margin-top:auto}.article-intro{max-width:65rem}.article-intro h1{font-size:clamp(2.45rem,5vw,4.7rem)!important}.article-byline{font-size:.85rem;color:var(--subtle);margin-top:.75rem}.article-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.38fr);gap:clamp(2rem,4vw,4rem)}.article-image{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.6rem;margin-bottom:2rem}.article-body h2{font-size:1.75rem;margin-top:2rem}.article-body p{margin-top:1rem;line-height:1.75}.article-body ul{margin:1rem 0;padding-left:1.25rem}.article-body li{margin-block:.4rem}.article-body{max-width:50rem}.article-layout aside{align-self:start}@media(max-width:860px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.article-layout{grid-template-columns:1fr}}@media(max-width:520px){.blog-grid{grid-template-columns:1fr}}
 .insights-preview{padding-bottom:4rem}
+
+/* Self-directed portfolio ventures */
+.ventures-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.venture-card{min-width:0;border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:var(--paper)}
+.venture-art{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.6rem;min-height:clamp(12rem,23vw,20rem);padding:1.5rem;overflow:hidden;text-align:center}
+.venture-art span{font-size:clamp(2.65rem,6.5vw,5.5rem);font-weight:800;letter-spacing:-.075em;line-height:1.1}
+.venture-art i{font-style:normal;color:var(--venture-accent)}
+.venture-art small{font-size:.85rem;letter-spacing:.07em;opacity:.86}
+.venture-siteguru{background:#17382d;color:#fff;--venture-accent:#d0fa68}
+.venture-webquick{background:#e4edff;color:#142f79;--venture-accent:#375dd1}
+.venture-crazyweb{background:#ffe4b8;color:#29231e;--venture-accent:#bc4c12}
+.venture-onlyapps{background:#231c43;color:#fff;--venture-accent:#bdacf9}
+.venture-copy{padding:clamp(1.3rem,3vw,2rem)}
+.venture-copy h2{font-size:clamp(1.7rem,3vw,2.7rem);letter-spacing:-.06em;margin:.65rem 0}
+.venture-copy>p:not(.kicker){color:var(--subtle)}
+.venture-copy .venture-focus{font-size:.86rem;margin:1rem 0 1.25rem}
+.venture-callout{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;background:var(--paper-2);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.4rem,4vw,3rem);margin-block:3rem}
+.venture-callout h2{font-size:clamp(1.8rem,3vw,3rem);letter-spacing:-.06em;margin:.5rem 0 .7rem}
+.venture-callout p:not(.kicker){max-width:43rem;color:var(--subtle)}
+.venture-callout .actions{margin:0;flex-shrink:0}
+.venture-callout>.button{flex-shrink:0}
+@media(max-width:760px){.ventures-grid{grid-template-columns:1fr;gap:1.3rem}.venture-callout{flex-direction:column;align-items:flex-start}.venture-art{min-height:12rem}}

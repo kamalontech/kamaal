@@ -225,6 +225,10 @@ const items = [
           {
             "name": "SEO case studies",
             "url": "/work/seo-case-studies/"
+          },
+          {
+            "name": "My digital ventures",
+            "url": "/ventures/"
           }
         ]
       },
