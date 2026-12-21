@@ -477,3 +477,27 @@ h1 em,h2 em{font:italic 400 .98em/.99 var(--display);letter-spacing:-.075em}
 .venture-callout .actions{margin:0;flex-shrink:0}
 .venture-callout>.button{flex-shrink:0}
 @media(max-width:760px){.ventures-grid{grid-template-columns:1fr;gap:1.3rem}.venture-callout{flex-direction:column;align-items:flex-start}.venture-art{min-height:12rem}}
+
+/* Featured independent ventures: responsive screenshot carousel */
+.venture-showcase{min-width:0;padding:clamp(1rem,2vw,1.65rem)}
+.venture-showcase .senior-visual-top{align-items:center;margin-bottom:1rem}
+.venture-showcase .senior-visual-top a{color:var(--paper);font-size:.75rem;letter-spacing:0}
+.venture-carousel-window{overflow:hidden;border-radius:.6rem}
+.venture-carousel-track{display:flex;transition:transform .55s cubic-bezier(.22,.75,.25,1);width:100%}
+.venture-slide{flex:0 0 100%;min-width:0;box-shadow:none;border:1px solid #ffffff2b;border-radius:.6rem}
+.venture-carousel-window:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.venture-slide-image{display:flex;align-items:center;justify-content:center;aspect-ratio:1.90;overflow:hidden;width:100%}
+.venture-siteguru-image{background:#111713}
+.venture-crazyweb-image{background:#fff}
+.venture-slide-image img{width:100%;height:100%;object-fit:contain}
+.venture-carousel-footer{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:1.1rem}
+.venture-slide-caption{display:grid;min-width:0;gap:.12rem}
+.venture-slide-caption strong{font-size:1.1rem;line-height:1.2}
+.venture-slide-caption span{color:#d3d9cf;font-size:.8rem}
+.venture-carousel-controls{display:none;gap:.4rem;align-items:center;flex-shrink:0}
+.venture-showcase[data-ready] .venture-carousel-controls{display:flex}
+.venture-carousel-controls button{appearance:none;display:grid;place-items:center;width:2.65rem;height:2.65rem;padding:0;border:1px solid #ffffff48;border-radius:50%;background:transparent;color:var(--paper);font:inherit;font-size:1.15rem;cursor:pointer;transition:background .2s,color .2s}
+.venture-carousel-controls button:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.venture-carousel-controls button:focus-visible,.venture-showcase a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:480px){.venture-carousel-controls button{width:2.5rem;height:2.5rem}.venture-slide-caption strong{font-size:1rem}.venture-slide-caption span{font-size:.75rem}.venture-showcase .senior-visual-top{font-size:.71rem}}
+@media(prefers-reduced-motion:reduce){.venture-carousel-track,.venture-carousel-controls button{transition:none}}
